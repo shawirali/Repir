@@ -1,6 +1,6 @@
 import React from 'react';
 import { Smartphone, Menu, X } from 'lucide-react';
-
+import logo from '../../public/dev.png'
 interface HeaderProps {
   isMenuOpen: boolean;
   setIsMenuOpen: (open: boolean) => void;
@@ -13,7 +13,7 @@ export default function Header({ isMenuOpen, setIsMenuOpen }: HeaderProps) {
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-3">
             <div className=" w-14 h-14">
-              <img src="/public/dev.png" alt="" />
+              <img src={logo} alt="" />
             </div>
             <div>
               <h1 className="text-2xl font-bold text-gray-900">Discounts Phone Repair</h1>
