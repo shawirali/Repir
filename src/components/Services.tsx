@@ -1,5 +1,5 @@
 import React from 'react';
-import { Smartphone, Battery, Droplets, Wifi, Volume2, Camera } from 'lucide-react';
+import { Smartphone, Battery, Droplets, BatteryCharging , Volume2, Camera } from 'lucide-react';
 
 const services = [
   {
@@ -21,7 +21,7 @@ const services = [
     features: ['Professional cleaning process', 'Component-level repair', 'Data recovery assistance']
   },
   {
-    icon: Wifi,
+    icon: BatteryCharging ,
     title: 'Charging Port Repair',
     description: 'Phone not charging properly? We repair and replace charging ports for reliable connectivity.',
     features: ['Port cleaning and repair', 'Replacement if necessary', 'Cable compatibility testing']
