@@ -15,32 +15,32 @@ interface CardData {
 const cardData: CardData[] = [
   {
     title: 'OTHER GADGETS',
-    description: '',
+    description: '..',
     imageUrl: card1,
   },
   {
     title: 'SMART WATCHES',
-    description: '',
+    description: '..',
     imageUrl: card2,
   },
   {
     title: 'I PHONE',
-    description: '',
+    description: '..',
     imageUrl: card3,
   },
   {
     title: 'LAPTOP',
-    description: '',
+    description: '..',
     imageUrl: card4,
   },
   {
     title: 'TABLETS',
-    description: '',
+    description: '..',
     imageUrl: card5,
   },
   {
     title: 'GAMING CONSOLES',
-    description: '',
+    description: '..',
     imageUrl: card6,
   },
 ];

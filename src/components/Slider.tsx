@@ -1,6 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight,  Users,  } from 'lucide-react';
 import {  Info, Rocket, Phone } from 'lucide-react';
+import slider1 from '../../public/dev1.png'
+import slider2 from '../../public/dev2.png'
+import slider3 from '../../public/dev3.png'
+import slider4 from '../../public/dev4.png'
+import slider5 from '../../public/dev5.png'
+
 
 interface Slide {
   id: number;
@@ -15,7 +21,7 @@ interface Slide {
 const slides: Slide[] = [
   {
     id: 1,
-    image: '/public/dev1.png',
+    image: slider1 ,
     title: 'Expert Phone Repair You Can Trust ',
     subtitle: 'Phone Repair ',
     description: 'Professional screen replacements and mobile device repairs with same-day service. Grand opening special pricing available now!',
@@ -24,7 +30,7 @@ const slides: Slide[] = [
   },
   {
     id: 4,
-    image: '/public/dev4.png',
+    image: slider2,
     title: 'Expert Phone Repair You Can Trust ',
     subtitle: 'Phone Repair ',
     description: 'Professional screen replacements and mobile device repairs with same-day service. Grand opening special pricing available now!',
@@ -33,7 +39,7 @@ const slides: Slide[] = [
   },
   {
     id: 5,
-    image: '/public/dev5.png',
+    image: slider3 ,
     title: 'Expert Phone Repair You Can Trust ',
     subtitle: 'Phone Repair ',
     description: 'Professional screen replacements and mobile device repairs with same-day service. Grand opening special pricing available now!',
@@ -42,7 +48,7 @@ const slides: Slide[] = [
   },
   {
     id: 2,
-    image: '/public/dev2.png',
+    image: slider4 ,
     title: 'Expert Phone Repair You Can Trust ',
     subtitle: 'Phone Repair ',
     description: 'Professional screen replacements and mobile device repairs with same-day service. Grand opening special pricing available now!',
@@ -51,7 +57,7 @@ const slides: Slide[] = [
   },
   {
     id: 3,
-    image: '/public/dev3.png',
+    image: slider5 ,
     title: 'Expert Phone Repair You Can Trust ',
     subtitle: 'Phone Repair ',
     description: 'Professional screen replacements and mobile device repairs with same-day service. Grand opening special pricing available now!',
