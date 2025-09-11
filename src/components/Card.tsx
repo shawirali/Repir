@@ -1,4 +1,10 @@
 import React from 'react';
+import card1 from '../../public/dev7.png'
+import card2 from '../../public/dev8.png'
+import card3 from '../../public/dev9.png'
+import card4 from '../../public/dev10.png'
+import card5 from '../../public/dev11.png'
+import card6 from '../../public/dev12.png'
 
 interface CardData {
   title: string;
@@ -10,32 +16,32 @@ const cardData: CardData[] = [
   {
     title: 'OTHER GADGETS',
     description: '',
-    imageUrl: '/dev7.png',
+    imageUrl: card1,
   },
   {
     title: 'SMART WATCHES',
     description: '',
-    imageUrl: '/dev8.png',
+    imageUrl: card2,
   },
   {
     title: 'I PHONE',
     description: '',
-    imageUrl: '/dev9.png',
+    imageUrl: card3,
   },
   {
     title: 'LAPTOP',
     description: '',
-    imageUrl: '/dev10.png',
+    imageUrl: card4,
   },
   {
     title: 'TABLETS',
     description: '',
-    imageUrl: '/dev11.png',
+    imageUrl: card5,
   },
   {
     title: 'GAMING CONSOLES',
     description: '',
-    imageUrl: '/dev12.png',
+    imageUrl: card6,
   },
 ];
 

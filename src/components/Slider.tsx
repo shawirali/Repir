@@ -185,7 +185,7 @@ const Slider: React.FC = () => {
         <div className="flex items-center space-x-3 text-white">
           <Users className="w-5 h-5 text-cyan-400" />
           <div className="flex flex-col leading-tight">
-            <span className="text-xl md:text-2xl font-semibold">10,000+</span>
+            <span className="text-xl md:text-2xl font-semibold">10,00+</span>
             <span className="text-xs text-gray-300">Happy Clients</span>
           </div>
         </div>
@@ -193,19 +193,19 @@ const Slider: React.FC = () => {
        <div className="flex space-x-3">
   {/* Learn More */}
   <button className="flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow hover:shadow-md transition">
-    <Info className="w-4 h-4 text-red-700" />
+    <Info className="w-4 h-4 text-white" />
     Learn More
   </button>
 
   {/* Get Started */}
   <button className="flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow hover:shadow-md transition">
-    <Rocket className="w-4 h-4 text-red-700" />
+    <Rocket className="w-4 h-4 text-white" />
     Get Started
   </button>
 
   {/* Contact Us */}
   <button className="flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow hover:shadow-md transition">
-    <Phone className="w-4 h-4 text-red-700" />
+    <Phone className="w-4 h-4 text-white" />
     Contact Us
   </button>
 </div>
@@ -213,7 +213,7 @@ const Slider: React.FC = () => {
       </div>
 
       {/* Right side: Scroll text */}
-      <div className="text-white/60 text-sm">
+      <div className="text-black/80 text-sm">
         <span className="animate-pulse">↓ Scroll down to explore more</span>
       </div>
     </div>

@@ -1,6 +1,6 @@
 'use client'
 import React from 'react';
-import { Smartphone, MapPin, Phone, Clock } from 'lucide-react';
+import { Smartphone, MapPin, Phone, Clock, Facebook, Instagram, Twitter } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -68,11 +68,26 @@ export default function Footer() {
 
         {/* Bottom Section */}
         <div className="border-t border-gray-800 mt-12 pt-8">
-          <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-gray-400 text-sm">
-              © 2025 Discounts Phone Repair. All rights reserved.
+          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <p className="text-gray-400 text-sm text-center md:text-left">
+              © 2023 Discounts Phone Repair. Powered by <a href="https://qbtechsolution.com" className="hover:text-blue-300 transition-colors">QBtechsolution.com</a>
             </p>
-            <div className="flex space-x-6 mt-4 md:mt-0">
+
+            {/* Social Media Icons */}
+            <div className="flex space-x-6">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                <Facebook className="h-5 w-5 text-gray-400 hover:text-blue-500 transition-colors" />
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <Instagram className="h-5 w-5 text-gray-400 hover:text-pink-500 transition-colors" />
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                <Twitter className="h-5 w-5 text-gray-400 hover:text-blue-400 transition-colors" />
+              </a>
+            </div>
+
+            {/* Policies */}
+            <div className="flex space-x-6">
               <a href="#" className="text-gray-400 hover:text-gray-300 text-sm transition-colors">Privacy Policy</a>
               <a href="#" className="text-gray-400 hover:text-gray-300 text-sm transition-colors">Terms of Service</a>
             </div>
