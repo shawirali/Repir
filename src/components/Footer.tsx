@@ -70,7 +70,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm text-center md:text-left">
-              © 2023 Discounts Phone Repair. Powered by <a href="https://qbtechsolution.com" className="hover:text-blue-300 transition-colors">QBtechsolution.com</a>
+              © 2023 To 2025 Discounts Phone Repair. Powered by <a href="https://qbtechsolution.com" className="hover:text-blue-300 transition-colors">QBtechsolution.com</a>
             </p>
 
             {/* Social Media Icons */}

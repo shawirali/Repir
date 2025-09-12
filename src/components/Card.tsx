@@ -24,7 +24,7 @@ const cardData: CardData[] = [
     imageUrl: card2,
   },
   {
-    title: 'I PHONE',
+    title: 'iPHONE',
     description: '..',
     imageUrl: card3,
   },
